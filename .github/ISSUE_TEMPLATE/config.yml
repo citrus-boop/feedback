@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private message
+    url: https://codingfreakapps.com/contact
+    about: For anything that should not be public, use the contact form on the website.
+  - name: Security problem
+    url: https://github.com/citrus-boop/feedback/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue for it.
