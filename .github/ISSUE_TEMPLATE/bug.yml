@@ -6,13 +6,11 @@ body:
     attributes:
       value: |
         This issue is **public**. Please do not paste passwords, tokens, private repository names or personal data.
-  - type: dropdown
+  - type: input
     id: product
     attributes:
       label: Product
-      options:
-        - Graftwork
-        - Website
+      description: Graftwork or Website. It is filled in when you come from the app or the website.
     validations:
       required: true
   - type: input

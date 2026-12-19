@@ -6,7 +6,7 @@ Public place to report bugs and suggest improvements for the [CodingFreakApps](h
 ## How to send feedback
 
 1. Open a [new issue](../../issues/new/choose) and pick **Bug report** or **Improvement**.
-2. Choose the product and fill in the form. Graftwork's *Send feedback* button and the website's footer link open the form already
+2. Write the product (Graftwork or Website) and fill in the form. Graftwork's *Send feedback* button and the website's footer link open the form already
    filled in with the product, version and system.
 3. Read it again before sending: **issues are public**. Do not paste passwords, tokens, private repository names, file paths with
    your user name, or any personal data.
